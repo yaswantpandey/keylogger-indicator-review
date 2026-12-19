@@ -1,0 +1,6 @@
+process_id,name,event
+app-1,accessibility-demo,keyboard_hook
+app-2,unknown-demo,raw_keyboard
+app-2,unknown-demo,hidden_window
+app-2,unknown-demo,startup_entry
+app-3,browser-demo,outbound_connection
